@@ -1,0 +1,21 @@
+while True:
+    operacion = input("Ingresa una operación (+,-,*,/) o escribe 'exit' para salir:")
+    if operacion == "exit":
+        break
+    if operacion not in ("+","-","*","/"): 
+        print ("NO ES UN SIGNO ACEPTADO")
+        continue
+
+    numero1 = float(input("ingresa un numero "))
+    numero2 = float(input("ingresa otro numero "))
+    if operacion == "+":
+        print("Resultado: ",numero1 + numero2)
+    elif operacion == "-":
+        print("Resultado: ",numero1 - numero2)
+    elif operacion == "*":
+        print("Resultado: ",numero1 * numero2)
+    elif operacion == "/":
+        if numero2 == 0:
+            print("NO ES POSIBLE DIVIDIR ENTRE 0")
+        else: 
+            print("Resultado: ",numero1 / numero2)
